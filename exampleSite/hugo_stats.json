@@ -1,0 +1,40 @@
+{
+  "htmlElements": {
+    "tags": [
+      "a",
+      "body",
+      "footer",
+      "h1",
+      "head",
+      "header",
+      "html",
+      "i",
+      "img",
+      "li",
+      "link",
+      "meta",
+      "p",
+      "script",
+      "span",
+      "title",
+      "ul"
+    ],
+    "classes": [
+      "fa",
+      "fa-facebook",
+      "fa-graduation-cap",
+      "fa-instagram",
+      "fa-pinterest",
+      "fa-shop",
+      "fa-solid",
+      "fa-tools",
+      "fa-twitter",
+      "fa-users",
+      "fa-youtube",
+      "fab",
+      "links",
+      "social-icons"
+    ],
+    "ids": null
+  }
+}

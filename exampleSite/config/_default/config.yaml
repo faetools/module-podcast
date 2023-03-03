@@ -1,0 +1,12 @@
+title: Example Podcast Site
+module:
+  imports:
+    - path: github.com/faetools/theme-podcast
+languages:
+  en:
+    locale: en_US
+defaultContentLanguage: en
+build:
+  writeStats: true
+params:
+  description: This is my awesome site description!

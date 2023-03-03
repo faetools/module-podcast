@@ -1,0 +1,15 @@
+{{- $name := .Get 0 | strings.TrimPrefix "fa-solid " -}}
+
+{{- if not $name -}}
+	{{- errorf "icon shortcode requires a parameter" -}}
+{{- end -}}
+
+{{- if not (hasPrefix $name "fa-") -}}
+	{{- $name = printf "fa-%s" $name -}}
+{{- end -}}
+
+<i aria-hidden=true class="fa-solid {{ $name -}}"></i>
+
+{{- with .Inner -}}
+	<span>{{ . }}</span>
+{{- end -}}

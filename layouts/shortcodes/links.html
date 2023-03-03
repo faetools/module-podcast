@@ -1,0 +1,7 @@
+<ul class="links">
+	{{- partial "nested-inner" (dict
+		"Inner" .Inner
+		"Page" .Page) |
+		replaceRE `^\s*<ul>\s*|\s*</ul>\s*$` "" |
+		safeHTML -}}
+</ul>

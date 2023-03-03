@@ -1,0 +1,8 @@
+{{- $title := .Get "title" | default (.Get 0) -}}
+{{- $descr := .Get "description" | default (.Get 1) -}}
+
+{{- partial "header" (dict
+	"Page" .Page.Page
+	"Title" $title
+	"Description" $descr
+	"IsShortCode" true) -}}
