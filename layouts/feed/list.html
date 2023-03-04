@@ -1,3 +1,7 @@
+{{/*
+	This will redirect /feed/ to the main podcast feed.
+*/}}
+
 {{- $mainFeed := index .Pages.ByWeight 0 -}}
 {{- $xml := $mainFeed.OutputFormats.Get "podcastFeed" -}}
 

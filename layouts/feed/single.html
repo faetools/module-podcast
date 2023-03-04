@@ -1,3 +1,7 @@
+{{/*
+	This will redirect `/feed/foo/` to `/feed/foo/index.xml`.
+*/}}
+
 {{- $feed := .OutputFormats.Get "podcastFeed" -}}
 
 <!DOCTYPE html>
