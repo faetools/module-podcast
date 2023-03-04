@@ -5,15 +5,8 @@
 {{ .Content }}
 
 <h2>Subpages</h2>
-{{ with .Pages }}
-	<ul>
-	{{ range . }}
-		<li><a href="{{ .Permalink }}">{{ .Kind }}: {{ .Title }}</a></li>
-	{{ end }}
-	</ul>
-{{ else }}
-	<p>No subpages defined.</p>
-{{ end }}
+
+{{ partial "subpages" . }}
 
 <h2>Alternative Output Formats</h2>
 

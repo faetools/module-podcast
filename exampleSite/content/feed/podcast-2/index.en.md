@@ -5,7 +5,7 @@ link: "/feed/podcast-2/"
 slug: "podcast-2"
 layout: episodes
 outputs:
-- mp3feed
+- podcastFeed
 ---
 
 Your podcast RSS feed: https://www.authenticgermanlearning.com/feed/podcast/

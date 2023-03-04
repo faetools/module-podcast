@@ -1,11 +1,12 @@
 ---
 title: "Podcast"
 description: "Podcast"
-link: "/feed/podcast/"
+# link: "/feed/podcast/"
 slug: "podcast"
 layout: episodes
 outputs:
-- mp3feed
+- HTML # in order to render redirects
+- podcastFeed
 ---
 
 Your podcast RSS feed: https://www.authenticgermanlearning.com/feed/podcast/

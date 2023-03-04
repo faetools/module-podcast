@@ -26,8 +26,8 @@ params:
     itunes_id: id1504783815
 
 outputFormats:
-  mp3feed:
-    MediaType: "application/rss+xml"
+  podcastFeed:
+    mediaType: "application/rss+xml"
     Rel: "alternate"
     # BaseName: "index"
     # path: "/feed/mp3"
@@ -35,3 +35,4 @@ outputFormats:
     IsHTML: false
     IsPlainText: true
     noUgly: true
+    permalinkable: true
