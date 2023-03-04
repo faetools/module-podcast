@@ -4,10 +4,6 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 		<title>{{ .Title }}</title>
-		{{ $fa := resources.Get "css/font-font-awesome.css" | minify }}
-		<link href="{{ $fa.RelPermalink }}" rel="stylesheet" />
-		{{ $css := resources.Get "css/main/podcast.scss" | toCSS | minify | fingerprint }}
-		<link href="{{ $css.RelPermalink }}" rel="stylesheet" />
 	</head>
 	<body>
 		{{- block "main" . }}{{- end }}

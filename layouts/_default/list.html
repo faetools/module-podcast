@@ -1,0 +1,32 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>
+
+{{ .Content }}
+
+<h2>Subpages</h2>
+{{ with .Pages }}
+	<ul>
+	{{ range . }}
+		<li><a href="{{ .Permalink }}">{{ .Kind }}: {{ .Title }}</a></li>
+	{{ end }}
+	</ul>
+{{ else }}
+	<p>No subpages defined.</p>
+{{ end }}
+
+<h2>Alternative Output Formats</h2>
+
+{{ with .AlternativeOutputFormats }}
+	<ul>
+	{{ range . }}
+		<li>
+			<a href="{{ .Permalink }}">{{ .RelPermalink }} ({{ .Rel }}, {{ .MediaType }})</a>
+		</li>
+	{{ end }}
+	</ul>
+{{ else }}
+	<p>No alternative output formats defined.</p>
+{{ end }}
+
+{{ end }}

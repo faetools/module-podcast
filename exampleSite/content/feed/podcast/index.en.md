@@ -1,4 +1,12 @@
-
+---
+title: "Podcast"
+description: "Podcast"
+link: "/feed/podcast/"
+slug: "podcast"
+layout: episodes
+outputs:
+- mp3feed
+---
 
 Your podcast RSS feed: https://www.authenticgermanlearning.com/feed/podcast/
 
