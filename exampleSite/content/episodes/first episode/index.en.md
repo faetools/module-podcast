@@ -1,7 +1,6 @@
 ---
 author: Patrice Brend'amour
 title: "Title"
-layout: episode
 eptype: full
 number: episode_number, e.g. 16
 duration: "episode duration e.g. 1:33:25"
@@ -10,15 +9,14 @@ short_description: Short blurb about this episode.
 mp3:
     asset_link: name of your MP3 file, e.g. "foodieflashback_XX.mp3"
     length: size in bytes, e.g. 112109285
-aac:
-    asset_link: name of your AAC file, e.g. "foodieflashback_XX.m4a"
-    length: size in bytes, e.g. 113126094
-# url: /<episode_number>
 tags: []
 image:
   url: images/<episode_image>
   alt: "Source: <someone>"
 draft: true/false (depending on whether it's ready to be published)
+podcast:
+  - podcast
+  - podcast-2
 ---
 
 <Content/show notes/links>
