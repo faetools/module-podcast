@@ -1,13 +1,157 @@
+{{/*
+	h/t
+	- https://blog.idrsolutions.com/create-rss-feed/
+	- https://brendamour.net/2021/04/18/how-to-publish-podcasts-with-the-hugo-static-site-generator/
+	- https://help.apple.com/itc/podcasts_connect/#/itcb54353390
+*/}}
+
+{{- /* We declare the XML version and the encoding type. */ -}}
+{{ `<?xml version="1.0" encoding="utf-8"?>` | safeHTML }}
+
 <rss
-	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+	{{/* Declare the version of the RSS feed. */}}
 	version="2.0"
-	xmlns:atom="http://www.w3.org/2005/Atom">
+
+	{{/* Declare the namespace for the Atom feed. */}}
+	xmlns:atom="http://www.w3.org/2005/Atom"
+
+	{{/* Declare it as an iTunes RSS feed. */}}
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+
+	{{/* Declare it as a Google Play Podcasts feed. */}}
+	xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0"
+
+	{{/* Declare the namespace for the syndication schedule. */}}
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+
+	{{/* Declare persistent URLs namespaces. */}}
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+
+	{{/* Declare Blubrry namespace. */}}
+	xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
+
+	{{/* Declare other namespaces. */}}
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md"
+>
+
+{{ $episodes := (where .Site.RegularPages "Params.part_of_podcast" "intersect" (slice .Slug)).ByDate.Reverse }}
+{{ $latest := index $episodes 0 }}
+
+{{/* We describe the RSS Feed. */}}
 <channel>
-    <title>feed/single.xml</title>
-    <link>Your Website</link>
-    <description>Podcast Abstracts</description>
-    <language>en-us</language>
-    <copyright>Science Podcasts</copyright>
+	{{/*
+		It’s important to have a clear, concise name for your podcast. Make your title specific. A show titled Our Community Bulletin is too vague to attract many subscribers, no matter how compelling the content.
+
+		Pay close attention to the title as Apple Podcasts uses this field for search.
+
+		If you include a long list of keywords in an attempt to game podcast search, your show may be removed from the Apple directory.
+	*/}}
+	<title>{{ .Title | default .Site.Title }}</title>
+
+	{{/* Link to self to identify its URL. */}}
+	<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />
+
+	{{/* Link back to the website. */}}
+	<link>{{ .Site.Home.Permalink }}</link>
+
+	{{/*
+		The show description.
+
+		Where description is text containing one or more sentences describing your podcast to potential listeners. The maximum amount of text allowed for this tag is 4000 bytes.
+
+		To include links in your description or rich HTML, adhere to the following technical guidelines: enclose all portions of your XML that contain embedded HTML in a CDATA section to prevent formatting issues, and to ensure proper link functionality. For example:
+	*/}}
+	<description>{{ .Description |
+		default .Site.Title |
+		partial "xml-content" }}</description>
+
+	{{/*
+		Add is the lastBuildDate tag, to be updated the next time we add a file to the feed.
+		So we can either use the current time or the last time we added an episode.
+	*/}}
+	<lastBuildDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+
+	{{/*
+		The language spoken on the show.
+
+		Because Apple Podcasts is available in territories around the world, it is critical to specify the language of a podcast. Apple Podcasts only supports values from the ISO 639 list (two-letter language codes, with some possible modifiers, such as "en-us").
+
+		Invalid language codes will cause your feed to fail Apple validation.
+	*/}}
+	<language>{{ site.Params.Locale |
+			default site.Language.String |
+			replaceRE "_" "-" }}</language>
+
+	{{/*
+		Set update period.
+	*/}}
+
+	{{/* Describes the period over which the channel format is updated. Acceptable values are: hourly, daily, weekly, monthly, yearly. If omitted, daily is assumed. */}}
+	<sy:updatePeriod>daily</sy:updatePeriod>
+
+	{{/* Used to describe the frequency of updates in relation to the update period. A positive integer indicates how many times in that period the channel is updated. For example, an updatePeriod of daily, and an updateFrequency of 2 indicates the channel format is updated twice daily. If omitted a value of 1 is assumed. */}}
+	<sy:updateFrequency>1</sy:updateFrequency>
+
+	{{/* TODO update version */}}
+	<generator>FaeTools.com/1.0.0</generator>
+
+	<copyright>{{ .Site.Params.copyright | default .Site.Title }}</copyright>
+
+	{{/*
+		Unknown tag, rendered by Blubrry
+		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	*/}}
+
+	{{/*
+		Render iTunes tags.
+	*/}}
+
+	{{/*
+		Add a summary.
+		Your summary cannot exceed 4,000 characters in length and should not include HTML, except for hyperlinks.
+	*/}}
+	<itunes:summary>{{ .Content | partial "xml-content" }}</itunes:summary>
+
+	{{/* Provide an author name. This could be longer for SEO and branding purposes. */}}
+	<itunes:author>{{ .Params.author.name | default .Site.Params.author | default .Site.Title }}</itunes:author>
+	{{ if not .Params.author.name }}
+		{{ warnf "No author name provided for %s, using %q as backup" . .Site.Params.author }}
+	{{ end }}
+
+	{{/* Set the rating. */}}
+	<itunes:explicit>
+		{{- if .Params.explicit -}}
+			true
+		{{- else -}}
+			clean
+		{{- end -}}
+	</itunes:explicit>
+
+	{{/* Set the show image. */}}
+	{{ with partial "img/featured" . }}
+	<itunes:image href="{{ .default.Permalink }}" />
+	{{ end }}
+
+	{{/* Provide an email address for the author. */}}
+
+	{{/*  https://blog.idrsolutions.com/create-rss-feed/  */}}
+	{{/*  <itunes:author>IDRSolutions</itunes:author>  */}}
+{{/*  <itunes:owner>
+        <itunes:name>IDRSolutions</itunes:name>
+        <itunes:email>contact2007@idrsolutions.com</itunes:email>
+    </itunes:owner>  */}}
+	{{/*  <itunes:categorytext="Technology">
+ </itunes:category>  */}}
+
+</channel>
+
+{{/*
+
+
     <!-- <atom:linkhref="http://www.files.idrsolutions.com/podcast.rss" rel="self" type="application/rss+xml" /> -->
     <lastBuildDate>{{ .PublishDate.Format "Wed, 2 Jan 2006 15:04:05 GMT" }}</lastBuildDate>
     <itunes:author>SciencePodcasts</itunes:author>
@@ -28,5 +172,5 @@
         <enclosure url="{{ $pg.Params.link }}" type="audio/mpeg" length="1" />
     </item>
     {{ end }}
-</channel>
+  */}}
 </rss>
