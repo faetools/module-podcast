@@ -10,7 +10,7 @@ featuredMedia:
     size: 2454439 # size in bytes, e.g. 112109285
     duration: '4:44' # duration of episode, e.g. 1:33:25
 summary: "the first episode is about this & that"
-part_of_podcast: # via slug of podcast (could also do via ID)
+partOfPodcast: # via slug of podcast (could also do via ID)
   - podcast
   - podcast-2
 ---

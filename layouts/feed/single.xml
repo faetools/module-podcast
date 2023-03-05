@@ -41,7 +41,7 @@
 
 {{ $dateFormat := "Mon, 02 Jan 2006 15:04:05 MST" }}
 
-{{ $episodes := (where .Site.RegularPages "Params.part_of_podcast" "intersect" (slice .Slug)).ByPublishDate.Reverse }}
+{{ $episodes := (where .Site.RegularPages "Params.partOfPodcast" "intersect" (slice .Slug .Params.id)).ByPublishDate.Reverse }}
 
 {{ $mediaTypes := slice ".mp3" ".wav" ".ogg" "audio/mpeg" }}
 {{ with .Params.mediaTypes }}
