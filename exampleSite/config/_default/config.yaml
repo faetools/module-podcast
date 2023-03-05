@@ -10,29 +10,15 @@ build:
   writeStats: true
 params:
   description: This is my awesome site description!
-  author:
-    name: Patrice
-    email: <email>
-  twitter: "@foodieflashback"
-
-  mainSections: ["blog", "episodes"] # see https://gohugo.io/functions/where/#mainsections
-
-  podcast:
-    description: <podcast description>
-    tagline: Foodie Flashback - Food & Memories
-    download_url: https://cdn.foodieflashback.com/episodes/
-    cdn_url: https://cdn.foodieflashback.com/
-    itunes_url: https://podcasts.apple.com/us/podcast/foodie-flashback/id1504783815
-    itunes_id: id1504783815
-
 outputFormats:
-  podcastFeed:
-    mediaType: "application/rss+xml"
-    Rel: "alternate"
-    # BaseName: "index"
-    # path: "/feed/mp3"
-    path: "/"
-    IsHTML: false
-    IsPlainText: true
+  PodcastFeed:
+    mediaType: 'application/rss+xml'
+    baseName: 'index'
+    rel: 'alternate'
+    isPlainText: false
+    isHTML: false
     noUgly: true
     permalinkable: true
+    suffixes:
+      - xml
+      - rss
