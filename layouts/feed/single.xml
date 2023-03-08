@@ -149,11 +149,11 @@
 	{{ end }}
 
 	{{/* Provide an author name. This could be longer for SEO and branding purposes. */}}
-	{{ $author := .Params.author.name | default .Site.Params.author | default .Site.Title }}
+	{{ $author := .Params.author | default .Site.Params.author | default .Site.Title }}
 	<itunes:author>{{ $author }}</itunes:author>
 
 	{{/* TODO research the best representation of author in config */}}
-	{{ if and (not .Params.author.name) .Site.Params.author }}
+	{{ if and (not .Params.author) .Site.Params.author }}
 		{{ warnf "No author name provided for %s, using %q as backup" . .Site.Params.author }}
 	{{ end }}
 
@@ -190,7 +190,7 @@
 	*/}}
 	<itunes:type>episodic</itunes:type>
 
-	{{ $email := .Params.author.email }}
+	{{ $email := .Params.email }}
 
 	<itunes:owner>
 		{{/* Provide the name of the author. */}}

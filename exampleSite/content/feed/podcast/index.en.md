@@ -4,9 +4,8 @@ description: "Learn German like a native speaker would by listening to the langu
 slug: "podcast"
 featuredMedia:
 - Authentic-German-Learning-Podcast.jpg
-author:
-  name: "Mark Rösler: deutscher Muttersprachler & Deutschlehrer, Genießer des Lebens und Philosoph"
-  email: "info@authenticgermanlearning.com" # required
+author: "Mark Rösler: deutscher Muttersprachler & Deutschlehrer, Genießer des Lebens und Philosoph"
+email: "info@authenticgermanlearning.com" # required
 # explicit: false
 categories:
   - "Health & Fitness > Mental Health"
@@ -135,7 +134,7 @@ outputs:
 - HTML # in order to render redirects
 - PodcastFeed
 # subtitle: "Learn German like a native speaker would by listening to the language and getting a “feel” for it. Our motto: Improve your German. Improve your life."
-# donationPage: "https://www.authenticgermanlearning.com/donate/" 
+# donationPage: "https://www.authenticgermanlearning.com/donate/"
 ---
 
 Learn German like a baby would by listening to the language and getting a "feel" for it. We're not only learning German here though: We are passionate about personal development of all kinds. Our motto: Improve your German. Improve your life. Listen to the podcast and let the German language wash over you, like music.
