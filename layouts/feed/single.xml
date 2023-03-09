@@ -167,7 +167,7 @@
 	*/}}
 	{{ $showImage := dict }}
 	{{ with partial "img/featured" . }}
-		{{ $showImage = . }}
+		{{ $showImage = . }}
 
 		{{ with .original.Permalink }}
 		<itunes:image href="{{ . }}" />
