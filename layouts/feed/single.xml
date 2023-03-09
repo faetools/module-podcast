@@ -166,7 +166,7 @@
 		Artwork must be a minimum size of 1400 x 1400 pixels and a maximum size of 3000 x 3000 pixels, in JPEG or PNG format, 72 dpi, with appropriate file extensions (.jpg, .png), and in the RGB colorspace. These requirements are different from the standard RSS image tag specifications.
 	*/}}
 	{{ $showImage := dict }}
-	{{ with partial "img/featured" . }}
+	{{ with partialCached "img/featured" . . }}
 		{{ $showImage = . }}
 
 		{{ with .original.Permalink }}
@@ -267,7 +267,7 @@
 
 		{{ $episodeLink := .Permalink }}
 
-		{{ with partial "img/featured" . | default $showImage }}
+		{{ with partialCached "img/featured" . . | default $showImage }}
 			{{ with .original.Permalink }}
 			{{/*
 				The episode artwork.
