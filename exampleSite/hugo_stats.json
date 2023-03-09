@@ -2,6 +2,7 @@
   "htmlElements": {
     "tags": [
       "a",
+      "audio",
       "body",
       "h1",
       "h2",
@@ -11,6 +12,7 @@
       "link",
       "meta",
       "p",
+      "source",
       "title",
       "ul"
     ],

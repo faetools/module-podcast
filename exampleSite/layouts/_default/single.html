@@ -2,20 +2,8 @@
 
 <h1>{{ .Title }}</h1>
 
+{{ partial "audio/player" . }}
+
 {{ .Content }}
-
-<h2>Alternative Output Formats</h2>
-
-{{ with .AlternativeOutputFormats }}
-	<ul>
-	{{ range . }}
-		<li>
-			<a href="{{ .Permalink }}">{{ .RelPermalink }} ({{ .Rel }}, {{ .MediaType }})</a>
-		</li>
-	{{ end }}
-	</ul>
-{{ else }}
-	<p>No alternative output formats defined.</p>
-{{ end }}
 
 {{ end }}
