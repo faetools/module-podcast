@@ -1,2 +1,2 @@
-# github.com/faetools/module-images v0.0.0-20230423101719-96bdbf34aa37
-# github.com/faetools/module-render-link v0.0.0-20230319100316-acb81cba0ec5
+# github.com/faetools/module-images v0.0.0-20230605223527-0310a422f607
+# github.com/faetools/module-render-link v0.0.0-20230605223341-82ca17395a44
