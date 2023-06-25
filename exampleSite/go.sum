@@ -2,3 +2,4 @@ github.com/faetools/font-font-awesome v0.0.0-20221221235405-aa8dc1705322 h1:cVV1
 github.com/faetools/font-font-awesome v0.0.0-20221221235405-aa8dc1705322/go.mod h1:z1ChBEFgFfKdKtW0Q/HlP0Dr6oNj+b2q0WaxQ1oZhsA=
 github.com/faetools/module-images v0.0.0-20230625035425-4bee33dbd22d/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625224936-dd635e161e42/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
+github.com/faetools/module-images v0.0.0-20230625233127-1eb31de8476a/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=

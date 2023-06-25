@@ -5,7 +5,7 @@
 	"Height" .Height
 ) -}}
 
-<picture class="{{ .Destination | replaceRE `[\.\s]+` `-` }}">
+<picture class="{{ .Destination | replaceRE `.*/` `` | replaceRE `[\.\s]+` `-` }}">
 	{{- $img := index $imgs 0 -}}
 
 	{{- $width := .Width -}}
