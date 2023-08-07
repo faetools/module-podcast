@@ -16,3 +16,4 @@ github.com/faetools/module-images v0.0.0-20230801001025-fdfdd5ec87a1/go.mod h1:r
 github.com/faetools/module-images v0.0.0-20230804202237-caf98fb6dd21/go.mod h1:r+Ta6lZrYBPdtX4Op+Y1IyDIRg5S2wiqEtfCsKCQcFs=
 github.com/faetools/module-images v0.0.0-20230806160939-afdaea8e05b7/go.mod h1:qUxalOWV9IcykSKsJ9cTtsh802jMGAEfTG7nws9telc=
 github.com/faetools/module-images v0.0.0-20230807150538-b948542409ca/go.mod h1:qUxalOWV9IcykSKsJ9cTtsh802jMGAEfTG7nws9telc=
+github.com/faetools/module-images v0.0.0-20230807153511-c93a73475a5b/go.mod h1:qUxalOWV9IcykSKsJ9cTtsh802jMGAEfTG7nws9telc=
