@@ -1,5 +1,5 @@
 module github.com/faetools/module-podcast
 
-go 1.21.0
+go 1.21.1
 
-require github.com/faetools/module-images v0.0.0-20230825170554-a9ca409b0573 // indirect
+require github.com/faetools/module-images v0.0.0-20230929213549-f77c721b08aa // indirect
