@@ -1,6 +1,6 @@
 module github.com/faetools/theme-podcast/exampleSite
 
-go 1.21.1
+go 1.21.3
 
 replace github.com/faetools/theme-podcast => ../
 
