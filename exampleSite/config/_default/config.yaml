@@ -4,7 +4,8 @@ module:
     - path: github.com/faetools/theme-podcast
 languages:
   en:
-    locale: en_US
+    params:
+      locale: en_US
 defaultContentLanguage: en
 build:
   writeStats: true

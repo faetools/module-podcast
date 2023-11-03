@@ -4,19 +4,48 @@
       "a",
       "audio",
       "body",
+      "button",
+      "div",
       "h1",
       "h2",
       "head",
       "html",
+      "i",
       "li",
       "link",
       "meta",
+      "option",
       "p",
+      "script",
+      "select",
       "source",
       "title",
       "ul"
     ],
-    "classes": null,
-    "ids": null
+    "classes": [
+      "audio-controls",
+      "audio-player",
+      "audio-progress",
+      "audio-title",
+      "audio-title-wrapper",
+      "audio-wrapper",
+      "back",
+      "fa-backward",
+      "fa-forward",
+      "fa-play",
+      "fas",
+      "flex-container",
+      "flex-item",
+      "forward",
+      "play-pause",
+      "progress-bar",
+      "speed-selector",
+      "text-item",
+      "ticker",
+      "title"
+    ],
+    "ids": [
+      "playback-speed"
+    ]
   }
 }

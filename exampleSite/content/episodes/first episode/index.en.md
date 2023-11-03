@@ -1,5 +1,5 @@
 ---
-title: "My First Episode"
+title: "My First Episode and it has a very long title that doesn't actually fit"
 date: 2020-12-31 21:00:37 +02:00
 description: "This is my first episode"
 id: "asdf-1234"
