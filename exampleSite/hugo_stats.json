@@ -11,6 +11,7 @@
       "head",
       "html",
       "i",
+      "label",
       "li",
       "link",
       "meta",
@@ -27,22 +28,19 @@
       "audio-player",
       "audio-progress",
       "audio-title",
-      "audio-title-wrapper",
       "audio-wrapper",
       "back",
       "fa-backward",
       "fa-forward",
       "fa-play",
+      "fa-rss",
       "fas",
-      "flex-container",
-      "flex-item",
       "forward",
       "play-pause",
+      "popup",
       "progress-bar",
       "speed-selector",
-      "text-item",
-      "ticker",
-      "title"
+      "ticker"
     ],
     "ids": [
       "playback-speed"

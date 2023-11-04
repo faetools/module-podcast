@@ -2,7 +2,7 @@
 
 <h1>{{ .Title }}</h1>
 
-{{ partial "audio/player" . }}
+{{ partial "audio/player" (dict "Page" .) }}
 
 {{ .Content }}
 
