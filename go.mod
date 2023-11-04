@@ -1,6 +1,6 @@
 module github.com/faetools/module-podcast
 
-go 1.21.1
+go 1.21.3
 
 require (
 	github.com/faetools/font-font-awesome v0.0.0-20231104022416-f9092566fdee // indirect
