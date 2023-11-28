@@ -1,10 +1,10 @@
 module github.com/faetools/module-podcast
 
-go 1.21.3
+go 1.21.4
 
 require (
-	github.com/faetools/font-font-awesome v0.0.0-20231109191718-29e1aa628290 // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20231109191516-f0587cdbe30c // indirect
-	github.com/faetools/module-images v0.0.0-20231109192123-0fe49d6a3b78 // indirect
-	github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20231128153755-cddc522ab4ed // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20231128153613-4d2e1eef0ae6 // indirect
+	github.com/faetools/module-images v0.0.0-20231128163056-324eba98a442 // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20231128153553-d87d1c60f364 // indirect
 )
