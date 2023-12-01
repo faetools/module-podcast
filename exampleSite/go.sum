@@ -10,11 +10,13 @@ github.com/faetools/font-font-awesome v0.0.0-20231031001502-206bfc391e7c/go.mod 
 github.com/faetools/font-font-awesome v0.0.0-20231104022416-f9092566fdee/go.mod h1:xc8kD+0vUJP7mQ3OzTGJqPa/+6UYdUAZQ/HkMDgxwVs=
 github.com/faetools/font-font-awesome v0.0.0-20231109191718-29e1aa628290/go.mod h1:ysyb10m1b6Pd9ULiEABK6dhgZCWXHh3gpvMZF4ZqmXA=
 github.com/faetools/font-font-awesome v0.0.0-20231128153755-cddc522ab4ed/go.mod h1:cU5QOpEwEiv+f7fb5HQkxHWvWH6SYMhoaLM5G/vHl6Y=
+github.com/faetools/font-font-awesome v0.0.0-20231201231100-a98f243176a0/go.mod h1:VzgcglxCfYbMd7+7Gi4oupUPk09n2fAQdfoTCPcJSZc=
 github.com/faetools/gotrue v0.0.0-20230802221638-c1276bc43a7f/go.mod h1:EeErUOAsnOuMzl9nh5RgHIS5TFlaTUfmE2f1ftL4H90=
 github.com/faetools/kit v0.0.9/go.mod h1:wKmItJieb0Lvl9sjQZty7RfHCJ5Kb3+dJPD7ETqPCp4=
 github.com/faetools/module-css-bundler v0.0.0-20231031001203-879352a4e6fa/go.mod h1:3Rp3P4jkeOuX7Z1wnIoSEB3ayKI0p9EuFoinKNKD3Jo=
 github.com/faetools/module-css-bundler v0.0.0-20231109191516-f0587cdbe30c/go.mod h1:buolPLwFB7L8avr+xHuocUxYlw0LJKfLLoT+oXqrBb0=
 github.com/faetools/module-css-bundler v0.0.0-20231128153613-4d2e1eef0ae6/go.mod h1:3MB1mx/3ZjWVmjUUeOL2mbSETQJxpFvcSL5cnWKjnns=
+github.com/faetools/module-css-bundler v0.0.0-20231201225759-fa48cd38ea63/go.mod h1:3MB1mx/3ZjWVmjUUeOL2mbSETQJxpFvcSL5cnWKjnns=
 github.com/faetools/module-images v0.0.0-20230625035425-4bee33dbd22d/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625224936-dd635e161e42/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230625233127-1eb31de8476a/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
@@ -46,9 +48,11 @@ github.com/faetools/module-images v0.0.0-20231031001724-ac7b3b63e4a3/go.mod h1:x
 github.com/faetools/module-images v0.0.0-20231109192123-0fe49d6a3b78/go.mod h1:gi9ZUtKv5Iu0xWfd3+C/EbAA5OfwN4/oxLZPdalc4yc=
 github.com/faetools/module-images v0.0.0-20231128163056-324eba98a442/go.mod h1:0bo85s2NKJ1E12EV81IAnTqV7oCxYweskpocwKCsSsQ=
 github.com/faetools/module-images v0.0.0-20231129104532-d1033490f834/go.mod h1:IJ8/50aSxA2g2P44h8QP+vFi9Wt7YpwbsLVWHrpxX40=
+github.com/faetools/module-images v0.0.0-20231201230716-822498a080bf/go.mod h1:IJ8/50aSxA2g2P44h8QP+vFi9Wt7YpwbsLVWHrpxX40=
 github.com/faetools/module-js-bundler v0.0.0-20231031001131-5b010b1b241b/go.mod h1:uQDviLl85GHkx13FoV9BvzHSHoQ1pTX29CxiWF+qzPU=
 github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c/go.mod h1:MWWLOs1GDiIiMu3CAvT8TL5vKmVw4FkQjFoedoBhRs4=
 github.com/faetools/module-js-bundler v0.0.0-20231128153553-d87d1c60f364/go.mod h1:OaJZ/wxd/CsFuRKutcT/38gQEc7rsXybBNRnGcjzGLU=
+github.com/faetools/module-js-bundler v0.0.0-20231201230832-389ae684200d/go.mod h1:OaJZ/wxd/CsFuRKutcT/38gQEc7rsXybBNRnGcjzGLU=
 github.com/frankban/quicktest v1.14.4/go.mod h1:4ptaffx2x8+WTWXmUCuVU6aPUX1/Mz7zb5vbUoiM6w0=
 github.com/fsnotify/fsnotify v1.6.0/go.mod h1:sl3t1tCWJFWoRz9R8WJCbQihKKwmorjAbSClcnxKAGw=
 github.com/google/uuid v1.3.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
