@@ -1,4 +1,4 @@
 github.com/faetools/dygo v0.0.31 h1:GE6oP/v1oxvdj54iTEqIF9NOPdOEoWbX74wexTTHNAc=
 github.com/faetools/dygo v0.0.31/go.mod h1:I8gYTMtd1wujqb9k89FQd8PE+JbRSlufhA032zsR048=
-github.com/faetools/font-font-awesome v0.0.0-20241221194650-ef54bb4a1b5d h1:ze2N/nLUU21mDBKBvF2yAioClLdhm7JkC3il56qa4fY=
-github.com/faetools/font-font-awesome v0.0.0-20241221194650-ef54bb4a1b5d/go.mod h1:tkhz4VIu2kl3kz7pnkS7xmt9c8sijqBvraU/6ad93g8=
+github.com/faetools/font-font-awesome v0.0.0-20241224005615-1c2e8e3a0384 h1:7yT33yanrs5G9eK8Cn93a2X4HZ/sx5JSH+ZLcOBjeRU=
+github.com/faetools/font-font-awesome v0.0.0-20241224005615-1c2e8e3a0384/go.mod h1:vyZA6d8JQciADmalKhlkhaYbQk8nnExvwPGrkzwWqKQ=
