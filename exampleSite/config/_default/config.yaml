@@ -1,7 +1,7 @@
 title: Example Podcast Site
 module:
   imports:
-    - path: github.com/faetools/theme-podcast
+    - path: github.com/faetools/module-podcast
 languages:
   en:
     params:

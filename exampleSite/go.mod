@@ -1,11 +1,7 @@
-module github.com/faetools/theme-podcast/exampleSite
+module github.com/faetools/module-podcast/exampleSite
 
 go 1.23.2
 
-replace github.com/faetools/theme-podcast => ../
+replace github.com/faetools/module-podcast => ../
 
-require (
-	github.com/faetools/dygo v0.0.31 // indirect
-	github.com/faetools/font-font-awesome v0.0.0-20241224005615-1c2e8e3a0384 // indirect
-	github.com/faetools/theme-podcast v0.0.0-20230302095653-389df5de0c61 // indirect
-)
+require github.com/faetools/module-podcast v0.0.0-20261217225833-6f6f349a877b // indirect
