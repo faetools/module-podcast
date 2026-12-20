@@ -1,22 +1,21 @@
 {{ define "main" }}
-
 <h1>EPISODE: {{ .Title }}</h1>
 
 <div class='post_extra mb-2'>
-  <div class="mr-1">
-    {{ partialCached "podcast-subscribe.html" . }}
-  </div>
-  {{ partial "share.html" . }}
+	<div class="mr-1">
+		{{ partialCached "podcast-subscribe.html" . }}
+	</div>
+	{{ partial "share.html" . }}
 </div>
 
 {{- $date := (dateFormat "02. January 2006" .Date) -}}
 <p class='post_date pale'>{{ $date }}</p>
-<h1 class='post_title'>#{{.Params.number}}: {{ .Title }}</h1>
+<h1 class='post_title'>#{{ .Params.number }}: {{ .Title }}</h1>
 
 <div class="post_downloads mb-2 mr-2">
 	<div class="icon-mic">
-	  <strong>Published:</strong>
-	  <em>{{ .PublishDate.Format "Jan 02, 2006" }}</em>
+		<strong>Published:</strong>
+		<em>{{ .PublishDate.Format "Jan 02, 2006" }}</em>
 	</div>
 	<div class="icon-download">
 		<strong>Download As:</strong>
@@ -24,8 +23,8 @@
 		<a href="{{ .Site.Params.podcast.download_url }}{{ .Params.mp3.asset_link }}" class="download-link">MP3</a>
 	</div>
 	<div class="icon-download"><strong>Rate</strong> <a
-        href="{{.Site.Params.podcast.itunes_url}}">on iTunes</a></div>
-  </div>
+			href="{{ .Site.Params.podcast.itunes_url }}">on iTunes</a></div>
+</div>
 </div>
 
 {{ .Content }}
@@ -34,14 +33,13 @@
 
 {{ with .AlternativeOutputFormats }}
 	<ul>
-	{{ range . }}
-		<li>
-			<a href="{{ .Permalink }}">Rel: '{{ .Rel }}', Media Type: '{{ .MediaType }}' </a>
-		</li>
-	{{ end }}
+		{{ range . }}
+			<li>
+				<a href="{{ .Permalink }}">Rel: '{{ .Rel }}', Media Type: '{{ .MediaType }}' </a>
+			</li>
+		{{ end }}
 	</ul>
 {{ else }}
 	<p>No alternative output formats defined.</p>
 {{ end }}
-
 {{ end }}

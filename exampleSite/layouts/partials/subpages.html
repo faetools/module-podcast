@@ -1,10 +1,10 @@
 {{ with .Pages }}
 	<ul>
-	{{ range . }}
-		<li>
-			<a href="{{ .Permalink }}">{{ .Kind }}: {{ .Title }} ({{ .RelPermalink }})</a>
-			{{ partial "subpages" . }}
-		</li>
-	{{ end }}
+		{{ range . }}
+			<li>
+				<a href="{{ .Permalink }}">{{ .Kind }}: {{ .Title }} ({{ .RelPermalink }})</a>
+				{{ partial "subpages" . }}
+			</li>
+		{{ end }}
 	</ul>
 {{ end }}

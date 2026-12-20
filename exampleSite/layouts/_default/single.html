@@ -1,9 +1,7 @@
 {{ define "main" }}
-
 <h1>{{ .Title }}</h1>
 
 {{ partial "audio/player" (dict "Page" .) }}
 
 {{ .Content }}
-
 {{ end }}
