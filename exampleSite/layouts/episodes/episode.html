@@ -18,10 +18,10 @@
 	  <strong>Published:</strong>
 	  <em>{{ .PublishDate.Format "Jan 02, 2006" }}</em>
 	</div>
-	<div class="icon-download"><strong>Download As:</strong> <a
-        href="{{.Site.Params.podcast.download_url}}{{.Params.aac.asset_link}}" class="download-link">AAC
-    M4A</a>, <a href="{{.Site.Params.podcast.download_url}}{{.Params.mp3.asset_link}}"
-                class="download-link">MP3</a>
+	<div class="icon-download">
+		<strong>Download As:</strong>
+		<a href="{{ .Site.Params.podcast.download_url }}{{ .Params.aac.asset_link }}" class="download-link">AAC M4A</a>,
+		<a href="{{ .Site.Params.podcast.download_url }}{{ .Params.mp3.asset_link }}" class="download-link">MP3</a>
 	</div>
 	<div class="icon-download"><strong>Rate</strong> <a
         href="{{.Site.Params.podcast.itunes_url}}">on iTunes</a></div>
