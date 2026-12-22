@@ -1,3 +1,12 @@
+{{- /*
+podcast-subscribe renders a Podlove subscribe button, loaded from the site's
+subscribe-button folder, for the site's podcast: its mp3 and aac feeds under
+feed/, the podcast's tagline as title and subtitle, the site's title as
+description, images/logo_feed.png under the podcast's cdn_url as cover and
+its itunes_url; and, for browsers without script, a link to the aac feed.
+
+. page.Page
+*/ -}}
 <script>
     window.podcastData = {
         "title": "{{$.Site.Params.podcast.tagline}}",

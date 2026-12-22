@@ -1,3 +1,12 @@
+{{- /*
+podlove renders an element for a Podlove web player and loads the player.
+It builds, in a script, the data of an episode page, from the site's podcast
+parameters and the page's number, title, short_description, content, publish
+date, duration, permalink and aac and mp3 assets, and the player's config,
+but never passes them to the player, so the element stays empty.
+
+. page.Page
+*/ -}}
 <!-- Player -->
 <div id="player" class="mb-2 mr-2"></div>
 <script src="https://cdn.podlove.org/web-player/5.x/embed.js"></script>

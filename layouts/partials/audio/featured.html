@@ -1,3 +1,23 @@
+{{- /*
+audio/featured returns the featured audio of a page, given alone or as Page,
+in a list of at most one map: of the media its featuredMedia and featured
+parameters name, the last whose extension is in MediaTypes or, where the page
+is given alone, among those audio/exts returns. A medium given as a URL with
+one of those extensions also matches where MediaTypes holds audio/mpeg.
+
+For a medium given as a URL, the map holds Name, the file's name, URL, the
+parsed URL, and Type, audio/mpeg where the extension is one of audio/exts.
+For one given as a map of URL, name, type, size and duration, it holds Name,
+its name, else the file's name, URL, its URL, else the link to the resource
+it names, and Type, Size and Duration. It fails where there is no such
+resource: it looks for it among the resources of the page given alone, or,
+given as Page, among Resources, not the page's.
+
+Page       page.Page
+MediaTypes []string            optional
+Resources  resource.Resources  optional
+returns    []map[string]any
+*/ -}}
 <!---
 This partial returns the featured audio of a page.
 --->

@@ -1,3 +1,10 @@
+{{- /*
+subpages renders a nested list of the pages under a page, each linking to its
+permalink and showing its kind, title and relative permalink, with its own
+subpages beneath it.
+
+. page.Page
+*/ -}}
 {{ with .Pages }}
 	<ul>
 		{{ range . }}
