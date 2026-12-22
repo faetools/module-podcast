@@ -1,9 +1,9 @@
 {{- /*
-podlove renders an element for a Podlove web player and loads the player.
-It builds, in a script, the data of an episode page, from the site's podcast
-parameters and the page's number, title, short_description, content, publish
-date, duration, permalink and aac and mp3 assets, and the player's config,
-but never passes them to the player, so the element stays empty.
+podlove renders a Podlove web player (version 5) for an episode page: an
+element, the player's script and a script that builds the episode, from the
+site's podcast parameters and the page's number, title, short_description,
+content, publish date, duration, permalink and aac and mp3 assets, and the
+player's config, and starts the player in the element with them.
 
 . page.Page
 */ -}}
@@ -73,5 +73,7 @@ but never passes them to the player, so the element stays empty.
 				sharePlaytime: true,
 			},
 		};
+
+		podlovePlayer('#player', episode, config);
 	})();
 </script>
