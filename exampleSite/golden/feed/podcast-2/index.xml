@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss
+	version="2.0"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+	xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md"
+>
+	<channel>
+		<title>Podcast 2</title>
+		<itunes:title>Podcast 2</itunes:title>
+		<atom:link href="https://example.org/feed/podcast-2/index.xml" rel="self" type="application/rss+xml" />
+		<link>https://example.org/</link>
+			<description>anotehr Podcast</description>
+		<lastBuildDate>Sat, 01 Jan 2000 01:00:02 CET</lastBuildDate>
+		<language>en-US</language>
+		<sy:updatePeriod>daily</sy:updatePeriod>
+		<sy:updateFrequency>1</sy:updateFrequency>
+		<generator>FaeTools.com/1.0.0</generator>
+		<copyright>Example Podcast Site</copyright>
+			<itunes:subtitle>anotehr Podcast</itunes:subtitle>
+			<itunes:summary>This is another podcast</itunes:summary>
+		<itunes:author>Example Podcast Site</itunes:author>
+		<itunes:explicit>no</itunes:explicit>
+		<itunes:type>episodic</itunes:type>
+		<itunes:owner>
+			<itunes:name>Example Podcast Site</itunes:name>
+		</itunes:owner>
+				<rawvoice:donate href="https://example.org/donate/">Donate</rawvoice:donate>
+				<podcast:funding url="https://example.org/donate/">Donate</podcast:funding>
+		<rawvoice:subscribe
+			feed="https://example.org/feed/podcast-2/index.xml"
+	></rawvoice:subscribe>
+			<item>
+				<title>My First Episode and it has a very long title that doesn&#39;t actually fit</title>
+				<enclosure
+					url="http://cld3097web.audiovideoweb.com/va90web25003/companions/Foundations%20of%20Rock/13.01.mp3"
+					type="audio/mpeg"
+					length="2454439"
+				/>
+						<itunes:image href="https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg" />
+						<image>
+							<title>My First Episode and it has a very long title that doesn&#39;t actually fit</title>
+							<url>https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg</url>
+							<link>https://example.org/episodes/first-episode/</link>
+						</image>
+					<itunes:duration>4:44</itunes:duration>
+					<description>This is my first episode</description>
+					<itunes:subtitle>This is my first episode</itunes:subtitle>
+					<googleplay:description>This is my first episode</googleplay:description>
+				<link>https://example.org/episodes/first-episode/</link>
+					<pubDate>Thu, 31 Dec 2020 21:00:37 +0200</pubDate>
+					<guid isPermaLink="false">asdf-1234</guid>
+					<itunes:summary>the first episode is about this &amp;amp; that</itunes:summary>
+				<itunes:author>Example Podcast Site</itunes:author>
+				<itunes:explicit>no</itunes:explicit>
+			</item>
+</channel>
+</rss>

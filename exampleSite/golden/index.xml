@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Home on Example Podcast Site</title>
+		<link>https://example.org/</link>
+		<description>Recent content in Home on Example Podcast Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<lastBuildDate>Fri, 31 Dec 2021 21:00:37 +0000</lastBuildDate>
+			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>My Second Episode</title>
+				<link>https://example.org/episodes/second-episode/</link>
+				<pubDate>Fri, 31 Dec 2021 21:00:37 +0000</pubDate>
+				<guid>https://example.org/episodes/second-episode/</guid>
+				<description>&lt;p&gt;The second episode is about&amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>My First Episode and it has a very long title that doesn&#39;t actually fit</title>
+				<link>https://example.org/episodes/first-episode/</link>
+				<pubDate>Thu, 31 Dec 2020 21:00:37 +0200</pubDate>
+				<guid>https://example.org/episodes/first-episode/</guid>
+				<description>the first episode is about this &amp;amp; that</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/donate/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/donate/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>A page</title>
+				<link>https://example.org/a-page/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/a-page/</guid>
+				<description>&lt;p&gt;This is a page.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Podcast 2</title>
+				<link>https://example.org/feed/podcast-2/index.xml</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/feed/podcast-2/index.xml</guid>
+				<description>&lt;p&gt;This is another podcast&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>The Authentic German Learning Podcast: Deutsch lernen wie ein Baby | Learn German online | Personal Development</title>
+				<link>https://example.org/feed/podcast/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/feed/podcast/</guid>
+				<description>&lt;p&gt;Learn German like a baby would by listening to the language and getting a &amp;ldquo;feel&amp;rdquo; for it. We&amp;rsquo;re not only learning German here though: We are passionate about personal development of all kinds. Our motto: Improve your German. Improve your life. Listen to the podcast and let the German language wash over you, like music.&lt;/p&gt;&#xA;&lt;p&gt;Lerne Deutsch wie ein Baby, indem du der Sprache zuhörst und ein &amp;ldquo;Gefühl&amp;rdquo; für sie bekommst. Wir lernen hier aber nicht nur Deutsch: Persönliche Entwicklung jeder Art ist unsere Leidenschaft. Unser Motto: Verbessere dein &lt;strong&gt;Deutsch&lt;/strong&gt;. Verbessere dein Leben. Höre dir den Podcast an und lass dich von der deutschen Sprache umspülen, wie Musik.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

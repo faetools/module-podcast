@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on Example Podcast Site</title>
+		<link>https://example.org/categories/</link>
+		<description>Recent content in Categories on Example Podcast Site</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+			<atom:link href="https://example.org/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Arts</title>
+				<link>https://example.org/categories/arts/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/arts/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Arts &gt; Performing Arts</title>
+				<link>https://example.org/categories/arts--performing-arts/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/arts--performing-arts/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Health &amp; Fitness &gt; Mental Health</title>
+				<link>https://example.org/categories/health--fitness--mental-health/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/health--fitness--mental-health/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kids &amp; Family &gt; Pets &amp; Animals</title>
+				<link>https://example.org/categories/kids--family--pets--animals/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/kids--family--pets--animals/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
