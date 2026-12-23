@@ -1,3 +1,12 @@
+{{- /*
+podlove renders a Podlove web player (version 5) for an episode page: an
+element, the player's script and a script that builds the episode, from the
+site's podcast parameters and the page's number, title, short_description,
+content, publish date, duration, permalink and aac and mp3 assets, and the
+player's config, and starts the player in the element with them.
+
+. page.Page
+*/ -}}
 <!-- Player -->
 <div id="player" class="mb-2 mr-2"></div>
 <script src="https://cdn.podlove.org/web-player/5.x/embed.js"></script>
@@ -64,5 +73,7 @@
 				sharePlaytime: true,
 			},
 		};
+
+		podlovePlayer('#player', episode, config);
 	})();
 </script>
