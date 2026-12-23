@@ -3,4 +3,4 @@
 # github.com/faetools/module-render-link v0.0.0-20261223103630-e5bd92826413
 # github.com/faetools/module-css-bundler v0.0.0-20261223103826-5e6e8cede549
 # github.com/faetools/module-js-bundler v0.0.0-20261223103745-18ac10bec5ac
-# github.com/faetools/font-font-awesome v0.0.0-20261223050912-c59bc04e91d2
+# github.com/faetools/font-font-awesome v0.0.0-20261223112913-9ab2a455d1bb
