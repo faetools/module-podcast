@@ -18,7 +18,7 @@
 		<atom:link href="https://example.org/feed/podcast/index.xml" rel="self" type="application/rss+xml" />
 		<link>https://example.org/</link>
 			<description>Learn German like a native speaker would by listening to the language and getting a “feel” for it. Our motto: Improve your German. Improve your life.</description>
-		<lastBuildDate>Sat, 01 Jan 2000 01:00:02 CET</lastBuildDate>
+			<lastBuildDate>Fri, 31 Dec 2021 21:00:37 +0000</lastBuildDate>
 		<language>en-US</language>
 		<sy:updatePeriod>daily</sy:updatePeriod>
 		<sy:updateFrequency>1</sy:updateFrequency>
@@ -69,10 +69,10 @@ Learn more at <a href="https://www.authenticgermanlearning.com/" class="external
 					url="http://cld3097web.audiovideoweb.com/va90web25003/companions/Foundations%20of%20Rock/13.01.mp3"
 					type="audio/mpeg"
 				/>
-						<itunes:image href="https://example.org/The_Puppy_{hash}.jpg" />
+						<itunes:image href="https://example.org/episodes/second-episode/artwork.jpg" />
 						<image>
 							<title>My Second Episode</title>
-							<url>https://example.org/The_Puppy_{hash}.jpg</url>
+							<url>https://example.org/episodes/second-episode/artwork.jpg</url>
 							<link>https://example.org/episodes/second-episode/</link>
 						</image>
 					<description>This is my second episode</description>
@@ -92,10 +92,10 @@ Learn more at <a href="https://www.authenticgermanlearning.com/" class="external
 					type="audio/mpeg"
 					length="2454439"
 				/>
-						<itunes:image href="https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg" />
+						<itunes:image href="https://example.org/episodes/first-episode/artwork.jpg" />
 						<image>
 							<title>My First Episode and it has a very long title that doesn&#39;t actually fit</title>
-							<url>https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg</url>
+							<url>https://example.org/episodes/first-episode/artwork.jpg</url>
 							<link>https://example.org/episodes/first-episode/</link>
 						</image>
 					<itunes:duration>4:44</itunes:duration>
