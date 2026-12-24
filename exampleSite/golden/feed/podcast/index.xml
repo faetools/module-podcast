@@ -18,7 +18,7 @@
 		<atom:link href="https://example.org/feed/podcast/index.xml" rel="self" type="application/rss+xml" />
 		<link>https://example.org/</link>
 			<description>Learn German like a native speaker would by listening to the language and getting a “feel” for it. Our motto: Improve your German. Improve your life.</description>
-		<lastBuildDate>Sat, 01 Jan 2000 00:00:00 UTC</lastBuildDate>
+			<lastBuildDate>Fri, 31 Dec 2021 21:00:37 +0000</lastBuildDate>
 		<language>en-US</language>
 		<sy:updatePeriod>daily</sy:updatePeriod>
 		<sy:updateFrequency>1</sy:updateFrequency>
@@ -79,7 +79,7 @@ Learn more at <a href="https://www.authenticgermanlearning.com/" class="external
 					<itunes:subtitle>This is my second episode</itunes:subtitle>
 					<googleplay:description>This is my second episode</googleplay:description>
 				<link>https://example.org/episodes/second-episode/</link>
-					<pubDate>Fri, 31 Dec 2021 21:00:37 UTC</pubDate>
+					<pubDate>Fri, 31 Dec 2021 21:00:37 +0000</pubDate>
 					<guid>https://example.org/episodes/second-episode/</guid>
 					<itunes:summary>&lt;p&gt;The second episode is about...&lt;/p&gt;</itunes:summary>
 				<itunes:author>Mark Rösler: deutscher Muttersprachler &amp; Deutschlehrer, Genießer des Lebens und Philosoph</itunes:author>
