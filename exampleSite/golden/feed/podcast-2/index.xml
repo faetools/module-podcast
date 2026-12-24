@@ -18,7 +18,7 @@
 		<atom:link href="https://example.org/feed/podcast-2/index.xml" rel="self" type="application/rss+xml" />
 		<link>https://example.org/</link>
 			<description>anotehr Podcast</description>
-		<lastBuildDate>Sat, 01 Jan 2000 01:00:02 CET</lastBuildDate>
+		<lastBuildDate>Sat, 01 Jan 2000 00:00:00 UTC</lastBuildDate>
 		<language>en-US</language>
 		<sy:updatePeriod>daily</sy:updatePeriod>
 		<sy:updateFrequency>1</sy:updateFrequency>
@@ -44,10 +44,10 @@
 					type="audio/mpeg"
 					length="2454439"
 				/>
-						<itunes:image href="https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg" />
+						<itunes:image href="https://example.org/episodes/first-episode/artwork.jpg" />
 						<image>
 							<title>My First Episode and it has a very long title that doesn&#39;t actually fit</title>
-							<url>https://example.org/Cara_de_quem_caiu_do_caminh%C3%A3o..._%28cropped%29_{hash}.jpg</url>
+							<url>https://example.org/episodes/first-episode/artwork.jpg</url>
 							<link>https://example.org/episodes/first-episode/</link>
 						</image>
 					<itunes:duration>4:44</itunes:duration>
