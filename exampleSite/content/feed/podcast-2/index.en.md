@@ -1,6 +1,6 @@
 ---
 title: "Podcast 2"
-description: "anotehr Podcast"
+description: "another podcast"
 link: "/feed/podcast-2/"
 slug: "podcast-2"
 outputs:
