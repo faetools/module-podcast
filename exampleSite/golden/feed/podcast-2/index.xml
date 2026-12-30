@@ -17,14 +17,14 @@
 		<itunes:title>Podcast 2</itunes:title>
 		<atom:link href="https://example.org/feed/podcast-2/index.xml" rel="self" type="application/rss+xml" />
 		<link>https://example.org/</link>
-			<description>anotehr Podcast</description>
+			<description>another podcast</description>
 			<lastBuildDate>Thu, 31 Dec 2020 21:00:37 +0200</lastBuildDate>
 		<language>en-US</language>
 		<sy:updatePeriod>daily</sy:updatePeriod>
 		<sy:updateFrequency>1</sy:updateFrequency>
 		<generator>FaeTools.com/1.0.0</generator>
 		<copyright>Example Podcast Site</copyright>
-			<itunes:subtitle>anotehr Podcast</itunes:subtitle>
+			<itunes:subtitle>another podcast</itunes:subtitle>
 			<itunes:summary>This is another podcast</itunes:summary>
 		<itunes:author>Example Podcast Site</itunes:author>
 		<itunes:explicit>no</itunes:explicit>

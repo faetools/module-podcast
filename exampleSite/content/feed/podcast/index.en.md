@@ -124,7 +124,6 @@ categories:
 # TV & Film > Film Reviews
 # TV & Film > TV Reviews
 id: 6c121dbe-cf85-5b7e-8b97-3f017744e9ba
-# TODO: automatic syndication
 syndication:
 - https://itunes.apple.com/podcast/authentic-german-learning-podcast-deutsch-lernen-wie/id1302798536
 - https://www.blubrry.com/authenticgermanlearning/
